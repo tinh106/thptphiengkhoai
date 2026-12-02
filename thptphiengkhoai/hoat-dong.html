@@ -1,0 +1,70 @@
+<!DOCTYPE html>
+<html lang="vi">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Hoạt động – Trường THPT Phiêng Khoài</title>
+    <link rel="icon" type="image/jpeg" href="assets/truong-phieeng-khoai.jpg">
+    <link rel="apple-touch-icon" href="assets/truong-phieeng-khoai.jpg">
+    <link rel="stylesheet" href="css/style.css">
+</head>
+<body>
+
+    <header>
+        <div class="brand">
+            <img src="assets/truong-phieeng-khoai.jpg" alt="Logo Trường THPT Phiêng Khoài" class="logo">
+            <h1>THPT Phiêng Khoài</h1>
+        </div>
+        <nav>
+            <a href="index.html">Trang chủ</a>
+            <a href="gioi-thieu.html">Giới thiệu</a>
+            <a href="thay-co.html">Thầy cô</a>
+            <a href="hoat-dong.html" class="active" aria-current="page">Hoạt động</a>
+            <a href="danh-gia.html">Đánh giá</a>
+            <a href="lien-he.html">Liên hệ</a>
+        </nav>
+    </header>
+
+    <main class="container">
+        <div class="activity-list">
+            <button class="activity-row" type="button" data-activity="hoc-tap">
+                <span>
+                    <span class="activity-title">Học tập và thi cử</span>
+                    <span class="activity-desc">Thời khóa biểu, lịch thi và kết quả thi theo năm</span>
+                </span>
+                <span class="activity-arrow" aria-hidden="true">›</span>
+            </button>
+            <button class="activity-row" type="button" data-activity="doan-doi">
+                <span>
+                    <span class="activity-title">Hoạt động Đoàn – Đội</span>
+                    <span class="activity-desc">Các ngày kỷ niệm: 26/3, 15/10, 19/5, 22/12, 20/11</span>
+                </span>
+                <span class="activity-arrow" aria-hidden="true">›</span>
+            </button>
+            <button class="activity-row" type="button" data-activity="cau-lac-bo">
+                <span>
+                    <span class="activity-title">Câu lạc bộ và thể thao</span>
+                    <span class="activity-desc">CLB Công nghệ số, phong trào văn nghệ – thể thao</span>
+                </span>
+                <span class="activity-arrow" aria-hidden="true">›</span>
+            </button>
+        </div>
+    </main>
+
+    <footer>
+        <p>Trường THPT Phiêng Khoài – Xã Phiêng Khoài, huyện Yên Châu, tỉnh Sơn La</p>
+        <p>&copy; 2026 Trường THPT Phiêng Khoài.</p>
+    </footer>
+
+    <dialog class="modal" id="activity-modal" aria-labelledby="modal-title">
+        <div class="modal-content">
+            <button class="modal-close" id="modal-close" type="button" aria-label="Đóng">&times;</button>
+            <h3 id="modal-title"></h3>
+            <div id="modal-body"></div>
+        </div>
+    </dialog>
+
+    <script src="js/activities.js"></script>
+
+</body>
+</html>

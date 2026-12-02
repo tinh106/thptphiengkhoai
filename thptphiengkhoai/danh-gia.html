@@ -1,0 +1,99 @@
+<!DOCTYPE html>
+<html lang="vi">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Đánh giá – Trường THPT Phiêng Khoài</title>
+    <link rel="icon" type="image/jpeg" href="assets/truong-phieeng-khoai.jpg">
+    <link rel="apple-touch-icon" href="assets/truong-phieeng-khoai.jpg">
+    <link rel="stylesheet" href="css/style.css">
+</head>
+<body>
+
+    <header>
+        <div class="brand">
+            <img src="assets/truong-phieeng-khoai.jpg" alt="Logo Trường THPT Phiêng Khoài" class="logo">
+            <h1>THPT Phiêng Khoài</h1>
+        </div>
+        <nav>
+            <a href="index.html">Trang chủ</a>
+            <a href="gioi-thieu.html">Giới thiệu</a>
+            <a href="thay-co.html">Thầy cô</a>
+            <a href="hoat-dong.html">Hoạt động</a>
+            <a href="danh-gia.html" class="active" aria-current="page">Đánh giá</a>
+            <a href="lien-he.html">Liên hệ</a>
+        </nav>
+    </header>
+
+    <section class="reviews">
+        <div class="reviews-inner">
+            <h2>Đánh giá về nhà trường</h2>
+            <p class="reviews-intro">Những chia sẻ từ phụ huynh, học sinh và cựu học sinh về môi trường học tập tại Trường THPT Phiêng Khoài.</p>
+
+            <form class="review-form" id="review-form">
+                <h3>Gửi đánh giá của bạn</h3>
+                <div class="form-row">
+                    <label for="rev-name">Họ tên</label>
+                    <input type="text" id="rev-name" name="name" required maxlength="60" placeholder="Ví dụ: Nguyễn Văn A">
+                </div>
+                <div class="form-row">
+                    <label for="rev-role">Bạn là</label>
+                    <select id="rev-role" name="role">
+                        <option>Phụ huynh học sinh</option>
+                        <option>Học sinh</option>
+                        <option>Cựu học sinh</option>
+                        <option>Khác</option>
+                    </select>
+                </div>
+                <div class="form-row">
+                    <span class="form-label">Đánh giá</span>
+                    <div class="star-input" role="radiogroup" aria-label="Số sao đánh giá">
+                        <input type="radio" id="star5" name="rating" value="5" required>
+                        <label for="star5" title="5 sao">★</label>
+                        <input type="radio" id="star4" name="rating" value="4">
+                        <label for="star4" title="4 sao">★</label>
+                        <input type="radio" id="star3" name="rating" value="3">
+                        <label for="star3" title="3 sao">★</label>
+                        <input type="radio" id="star2" name="rating" value="2">
+                        <label for="star2" title="2 sao">★</label>
+                        <input type="radio" id="star1" name="rating" value="1">
+                        <label for="star1" title="1 sao">★</label>
+                    </div>
+                </div>
+                <div class="form-row">
+                    <label for="rev-text">Nhận xét</label>
+                    <textarea id="rev-text" required maxlength="500" rows="4" placeholder="Chia sẻ cảm nhận của bạn về nhà trường..."></textarea>
+                </div>
+                <button type="submit" class="btn-form">Gửi đánh giá</button>
+                <p class="form-note" id="form-note" role="status"></p>
+            </form>
+
+            <div class="review-grid">
+                <article class="review">
+                    <div class="review-stars" aria-label="5 trên 5 sao">★★★★★</div>
+                    <p class="review-text">“Nhà trường quan tâm đến từng học sinh và thường xuyên trao đổi với gia đình về tình hình học tập của con. Tôi rất yên tâm khi gửi con theo học tại trường.”</p>
+                    <p class="review-author">Chị Lò Thị Mai<span class="review-role">Phụ huynh học sinh lớp 10</span></p>
+                </article>
+                <article class="review">
+                    <div class="review-stars" aria-label="5 trên 5 sao">★★★★★</div>
+                    <p class="review-text">“Thầy cô tận tâm và luôn sẵn sàng giúp đỡ khi em gặp khó khăn. Các hoạt động Đoàn và câu lạc bộ giúp em tự tin hơn rất nhiều.”</p>
+                    <p class="review-author">Hà Văn Sơn<span class="review-role">Học sinh lớp 11</span></p>
+                </article>
+                <article class="review">
+                    <div class="review-stars" aria-label="5 trên 5 sao">★★★★★</div>
+                    <p class="review-text">“Ba năm học tại trường là khoảng thời gian em luôn ghi nhớ. Kiến thức và kỹ năng được thầy cô truyền dạy đã giúp em vững bước vào đại học.”</p>
+                    <p class="review-author">Vì Thị Hương<span class="review-role">Cựu học sinh khóa trước</span></p>
+                </article>
+            </div>
+        </div>
+    </section>
+
+    <footer>
+        <p>Trường THPT Phiêng Khoài – Xã Phiêng Khoài, huyện Yên Châu, tỉnh Sơn La</p>
+        <p>&copy; 2026 Trường THPT Phiêng Khoài.</p>
+    </footer>
+
+    <script src="js/reviews.js"></script>
+
+</body>
+</html>

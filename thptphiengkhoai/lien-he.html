@@ -1,0 +1,55 @@
+<!DOCTYPE html>
+<html lang="vi">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Liên hệ – Trường THPT Phiêng Khoài</title>
+    <link rel="icon" type="image/jpeg" href="assets/truong-phieeng-khoai.jpg">
+    <link rel="apple-touch-icon" href="assets/truong-phieeng-khoai.jpg">
+    <link rel="stylesheet" href="css/style.css">
+</head>
+<body>
+
+    <header>
+        <div class="brand">
+            <img src="assets/truong-phieeng-khoai.jpg" alt="Logo Trường THPT Phiêng Khoài" class="logo">
+            <h1>THPT Phiêng Khoài</h1>
+        </div>
+        <nav>
+            <a href="index.html">Trang chủ</a>
+            <a href="gioi-thieu.html">Giới thiệu</a>
+            <a href="thay-co.html">Thầy cô</a>
+            <a href="hoat-dong.html">Hoạt động</a>
+            <a href="danh-gia.html">Đánh giá</a>
+            <a href="lien-he.html" class="active" aria-current="page">Liên hệ</a>
+        </nav>
+    </header>
+
+    <section class="contact">
+        <h2>Liên hệ</h2>
+        <p>Trường THPT Phiêng Khoài – Xã Phiêng Khoài, huyện Yên Châu, tỉnh Sơn La.</p>
+        <button type="button" class="btn-support" id="support-open">Thầy cô hỗ trợ</button>
+    </section>
+
+    <footer>
+        <p>Trường THPT Phiêng Khoài – Xã Phiêng Khoài, huyện Yên Châu, tỉnh Sơn La</p>
+        <p>&copy; 2026 Trường THPT Phiêng Khoài.</p>
+    </footer>
+
+    <dialog class="modal" id="support-modal" aria-labelledby="support-title">
+        <div class="modal-content">
+            <button class="modal-close" id="support-close" type="button" aria-label="Đóng">&times;</button>
+            <h3 id="support-title">Thầy cô hỗ trợ</h3>
+            <ul class="support-list">
+                <li>
+                    <span class="support-name">Thầy Lê Văn Lợi</span>
+                    <span class="support-role">Điện thoại: <a href="tel:0975126618">0975 126 618</a></span>
+                </li>
+            </ul>
+        </div>
+    </dialog>
+
+    <script src="js/support.js"></script>
+
+</body>
+</html>
